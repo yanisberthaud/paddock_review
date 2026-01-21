@@ -50,6 +50,7 @@ function formula1_setup() {
 	register_nav_menus(
 		array(
 			'menu-1' => esc_html__( 'Primary', 'formula1' ),
+			'teams-menu' => esc_html__( 'Teams Bar', 'formula1' ),
 		)
 	);
 
